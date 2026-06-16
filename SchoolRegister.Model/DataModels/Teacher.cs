@@ -1,0 +1,10 @@
+namespace SchoolRegister.Model.DataModels;
+
+public class Teacher : User
+{
+    public string Title {get; set;} = null!;
+
+    public virtual IList<Subject>? Subjects {get; set;}
+
+    public Teacher() {}
+}
